@@ -8,6 +8,3 @@
 	(constraint hole_size (min 0.15mm) (max 0.15mm))
 	(condition "A.Via_Type == 'Through'")
 )
-(rule "Minimum drill size 1"
-	(constraint hole_size (min 0.2mm))
-)
